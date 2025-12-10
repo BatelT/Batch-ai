@@ -1,0 +1,5 @@
+{
+  "name": "BatchGen AI",
+  "description": "A powerful batch image generation tool. Upload a CSV of variables, define a prompt template, and generate up to 60 variations instantly using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
